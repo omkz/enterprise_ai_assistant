@@ -64,3 +64,7 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+gem "neighbor", "~> 0.6.0"
+
+gem "ollama-ai", "~> 1.3"
