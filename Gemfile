@@ -65,6 +65,6 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "neighbor", "~> 0.6.0"
+gem "neighbor", "~> 1.0.0"
 
 gem "ollama-ai", "~> 1.3"
